@@ -1,0 +1,12 @@
+click==8.4.1
+dotenv==0.9.9
+mypy_extensions==1.1.0
+mysql-connector-python==9.7.0
+packaging==26.2
+pathspec==1.1.1
+platformdirs==4.10.0
+PyQt6==6.11.0
+PyQt6-Qt6==6.11.1
+PyQt6_sip==13.11.1
+python-dotenv==1.2.2
+pytokens==0.4.1
