@@ -287,7 +287,7 @@ QComboBox::drop-down {
 }
 
 QComboBox::down-arrow {
-	image:url(/Users/erfan/Documents/Python/GitHub Projects/Hospital Management/down-arrow.png);
+	image:url(/Users/erfan/Documents/Work/GitHub_Projects/Hospital Management/src/down-arrow.png);
 	width: 12 px;
 	height: 12px;
 	margin-right: 10px;
